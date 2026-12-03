@@ -38,13 +38,7 @@ Sans le fichier `baby_cry_classifier.tflite`, l'application compile et se lance,
 
 ## 0. Chemin Windows sans accents (important)
 
-AGP 9.5 sur Windows échoue sur les chemins contenant des caractères non-ASCII (`pleur_bébé`). Le projet validé est dans :
-
-```text
-C:\wamp64\www\pleur_bebe
-```
-
-Utilisez cette copie ASCII, ou renommez le dossier d'origine sans accent. Le build de validation, les tests unitaires et l'APK debug ont été produits dans cette copie.
+AGP 9.5 sur Windows échoue sur les chemins contenant des caractères non-ASCII. Placez le projet dans un dossier sans accent (par exemple `pleur_bebe`), puis ouvrez ce dossier dans Android Studio. Le build de validation, les tests unitaires et l'APK ont été produits dans une copie ASCII.
 
 ## 1. Produire le modèle
 
@@ -64,7 +58,7 @@ Le fichier `labels.txt` est fourni pour référence. Les labels sont aussi embar
 Script utilitaire Windows :
 
 ```powershell
-.\scripts\install-model.ps1 -ModelPath "C:\chemin\baby_cry_classifier.tflite" -ConfigPath "C:\chemin\model_config.json"
+.\scripts\install-model.ps1 -ModelPath ".\baby_cry_classifier.tflite" -ConfigPath ".\model_config.json"
 ```
 
 ## 2. Versions utilisées
@@ -101,7 +95,7 @@ Le build avertit si le modèle est absent, mais ne bloque pas la compilation. Ce
 
 - `.\gradlew.bat :app:testDebugUnitTest` : **15 tests, 0 échec** (6 lissage, 4 mapping, 3 session, 2 fenêtrage).
 - `.\gradlew.bat :app:assembleRelease` : **BUILD SUCCESSFUL**.
-- APK release signé : `C:\wamp64\www\pleur_bebe\app\build\outputs\apk\release\app-release-signed.apk` (**157 Mo**, toutes ABI, non minifié), `versionCode 4`, `versionName 1.2.0`.
+- APK release signé : `app\build\outputs\apk\release\app-release-signed.apk` (**157 Mo**, toutes ABI, non minifié), `versionCode 4`, `versionName 1.2.0`.
 - Testé sur un émulateur **Android 17 / API 37** : conditions d'utilisation, accueil, progression d'analyse et états d'erreur. Le micro de l'émulateur a renvoyé une erreur de lecture ; le résultat final de la session de 6 s doit être vérifié sur un téléphone physique.
 - Permissions vérifiées dans l'APK : `RECORD_AUDIO`, `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_MICROPHONE`, `POST_NOTIFICATIONS`. Les permissions réseau ajoutées par des dépendances ont été retirées via `tools:node="remove"` : l'APK ne contient **ni INTERNET ni ACCESS_NETWORK_STATE**.
 - Modèle final : quantification **dynamic**, **4,58 Mo**. Test : F1 macro 6 classes **0,314**, F1 macro 5 causes **0,221**, F1 détection des pleurs **0,909** (précision 0,902 / rappel 0,915). Seuils calibrés : cry **0,748**, cause **0,300**. Latence CPU VPS : **25,5 ms** de moyenne, 30,1 ms p95 par fenêtre.

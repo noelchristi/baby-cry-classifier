@@ -1,6 +1,7 @@
 #!/bin/bash
 set -euo pipefail
-cd /root/pleur_bebe
+# Exécuter depuis la racine du projet (contient train_server.py et venv/).
+# Le service systemd doit définir WorkingDirectory sur ce dossier.
 
 export DEBIAN_FRONTEND=noninteractive
 export PIP_DISABLE_PIP_VERSION_CHECK=1
