@@ -1,0 +1,11 @@
+{
+  "projects": [
+    {
+      "name": "Pleur Bébé",
+      "status": "Disponible",
+      "description": "Application Android gratuite et hors-ligne, dotée d’une IA locale, qui écoute quelques secondes, détecte les pleurs et propose une cause probable. Aide indicative, sans diagnostic médical.",
+      "url": "../",
+      "supportUrl": ""
+    }
+  ]
+}

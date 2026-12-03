@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pleur Bébé</string>
+
+    <string name="status_idle">Arrêté</string>
+    <string name="status_listening">Écoute en cours</string>
+    <string name="status_calm">Calme</string>
+    <string name="status_cry">Pleurs détectés</string>
+    <string name="status_error">Erreur</string>
+    <string name="status_idle_subtitle">Une IA locale analyse quelques secondes de son. Aucune donnée audio n\'est enregistrée.</string>
+    <string name="status_listening_subtitle">L\'IA locale écoute quelques secondes. Aucune donnée audio n\'est enregistrée.</string>
+    <string name="status_calm_subtitle">Aucun pleur détecté pendant cette analyse.</string>
+    <string name="status_cry_subtitle">Des pleurs ont été détectés. La cause est une aide indicative.</string>
+    <string name="status_error_subtitle">Consultez le message ci-dessous.</string>
+
+    <string name="start_listening">Analyser les pleurs</string>
+    <string name="stop_listening">Arrêter l\'analyse</string>
+    <string name="new_analysis">Nouvelle analyse</string>
+    <string name="analysis_remaining">Encore %1$d s</string>
+    <string name="analysis_seconds">Analyse de %1$d secondes</string>
+    <string name="analysis_result">Résultat de l\'analyse</string>
+    <string name="offline_badge">100 % hors-ligne</string>
+    <string name="ai_badge">IA locale</string>
+    <string name="ai_notice">Analyse par une IA locale : résultat probabiliste, pas un diagnostic.</string>
+    <string name="info_content_description">À propos et confidentialité</string>
+
+    <string name="cause_title">Cause probable</string>
+    <string name="cause_confidence">Confiance de la cause : %1$d %%</string>
+    <string name="cause_hungry">Faim</string>
+    <string name="cause_tired">Fatigue</string>
+    <string name="cause_belly_pain">Douleur / ventre</string>
+    <string name="cause_burping">Rot</string>
+    <string name="cause_discomfort">Inconfort</string>
+    <string name="cause_unknown">Cause incertaine</string>
+    <string name="cause_unknown_explanation">Le pleur est détecté, mais la confiance est insuffisante pour proposer une cause.</string>
+    <string name="cause_not_available">Lancez une analyse de quelques secondes pour obtenir un résultat.</string>
+    <string name="no_cry">Pas de pleurs</string>
+
+    <string name="scores_title">Scores récents</string>
+    <string name="score_percent">%1$d %%</string>
+    <string name="not_available">—</string>
+
+    <string name="history_title">Détections récentes</string>
+    <string name="history_empty">Aucune détection pour le moment.</string>
+    <string name="history_time_content_description">Détection à %1$s</string>
+
+    <string name="disclaimer_title">Avertissement médical</string>
+    <string name="disclaimer_text">Aide indicative, ne remplace pas un avis médical. Si le bébé semble souffrir, a de la fièvre ou pleure de façon inhabituelle, consultez un professionnel de santé.</string>
+    <string name="disclaimer_footer">Aide indicative — ne remplace pas un avis médical.</string>
+
+    <string name="permission_title">Micro requis</string>
+    <string name="permission_rationale">L\'application a besoin du micro pour écouter les pleurs. Le son est analysé localement et n\'est jamais enregistré.</string>
+    <string name="permission_allow">Autoriser le micro</string>
+    <string name="permission_permanently_denied_title">Micro bloqué</string>
+    <string name="permission_permanently_denied_text">Autorisez le micro dans les paramètres de l\'application, puis revenez dans Pleur Bébé.</string>
+    <string name="open_settings">Ouvrir les paramètres</string>
+    <string name="retry">Réessayer</string>
+
+    <string name="notification_warning_title">Notifications désactivées</string>
+    <string name="notification_warning_text">L\'écoute continue, mais la notification du service peut être masquée. Autorisez les notifications pour la voir.</string>
+    <string name="notification_allow">Autoriser les notifications</string>
+
+    <string name="error_title">Un problème est survenu</string>
+    <string name="error_model_missing_title">Modèle IA introuvable</string>
+    <string name="error_model_missing_text">Copiez baby_cry_classifier.tflite dans app/src/main/assets/, puis reconstruisez l\'application. Le modèle est produit par le notebook de l\'étape 1.</string>
+    <string name="error_model_load_title">Impossible de charger le modèle</string>
+    <string name="error_model_load_text">Vérifiez que baby_cry_classifier.tflite est valide et que model_config.json est présent dans les assets.</string>
+    <string name="error_permission_title">Micro non autorisé</string>
+    <string name="error_permission_text">Autorisez le micro pour démarrer l\'écoute.</string>
+    <string name="error_mic_busy_title">Micro indisponible</string>
+    <string name="error_mic_busy_text">Une autre application utilise peut-être le micro. Fermez-la puis réessayez.</string>
+    <string name="error_audio_read_title">Erreur de lecture audio</string>
+    <string name="error_audio_read_text">La capture audio s\'est arrêtée. Vérifiez le micro puis réessayez.</string>
+    <string name="error_inference_title">Erreur d\'analyse</string>
+    <string name="error_inference_text">L\'inférence du modèle a échoué. Arrêtez puis redémarrez l\'écoute.</string>
+    <string name="error_unknown_title">Erreur inattendue</string>
+    <string name="error_unknown_text">Arrêtez puis redémarrez l\'écoute. Si le problème persiste, redémarrez l\'application.</string>
+
+    <string name="notification_channel_name">Écoute des pleurs</string>
+    <string name="notification_channel_description">Notification du service d\'écoute en avant-plan.</string>
+    <string name="notification_title">Pleur Bébé écoute</string>
+    <string name="notification_text">Analyse IA locale des pleurs en cours. Aucune donnée audio n\'est enregistrée.</string>
+    <string name="notification_stop">Arrêter</string>
+
+    <string name="analysis_in_progress">Analyse en cours…</string>
+    <string name="analysis_stabilizing">Validation sur 2 fenêtres sur 3…</string>
+    <string name="calm">Calme</string>
+    <string name="cry_detected">Pleurs détectés</string>
+    <string name="listening">Écoute en cours</string>
+    <string name="idle">Arrêté</string>
+
+    <string name="status_content_description">État : %1$s</string>
+    <string name="confidence_bar_content_description">Confiance : %1$d pour cent</string>
+    <string name="close">Fermer</string>
+
+    <string name="privacy_dialog_title">Confidentialité et usage</string>
+    <string name="privacy_dialog_text">Pleur Bébé fonctionne entièrement hors-ligne. L\'analyse est réalisée par une intelligence artificielle (IA) locale embarquée dans l\'application. Le micro est utilisé uniquement pendant l\'écoute. Aucun audio n\'est enregistré, transmis ou sauvegardé. Seuls des scores et des horodatages restent en mémoire pendant la session. Cette application est une aide indicative et ne remplace pas un avis médical.</string>
+
+    <string name="terms_title">Conditions d\'utilisation</string>
+    <string name="terms_subtitle">À lire et accepter avant de commencer.</string>
+    <string name="terms_intro">Pleur Bébé est un outil expérimental d\'intelligence artificielle (IA), gratuit et hors-ligne, destiné à aider les parents à mieux comprendre les pleurs de leur bébé. Il ne s\'agit ni d\'un dispositif médical, ni d\'un test de diagnostic.</string>
+    <string name="terms_ai_title">Une intelligence artificielle locale</string>
+    <string name="terms_ai">Pleur Bébé utilise un modèle d\'apprentissage automatique (YAMNet + classifieur) exécuté directement sur votre téléphone. Les résultats sont des probabilités calculées par cette IA, pas une analyse humaine. L\'IA peut se tromper, notamment si le son est éloigné, bruité ou différent de son corpus d\'entraînement.</string>
+    <string name="terms_medical_title">Aide indicative, pas un avis médical</string>
+    <string name="terms_medical">Les résultats sont approximatifs et peuvent être erronés. Ils ne remplacent en aucun cas l\'avis, le diagnostic ou le traitement d\'un professionnel de santé. Si le bébé semble souffrir, a de la fièvre, respire difficilement, présente un changement inhabituel ou pleure de façon inquiétante, consultez immédiatement un professionnel de santé ou les services d\'urgence.</string>
+    <string name="terms_privacy_title">Confidentialité</string>
+    <string name="terms_privacy">L\'application ne demande aucune permission réseau pour fonctionner et n\'enregistre aucun audio. Le micro est utilisé uniquement pendant une analyse de quelques secondes. Les scores et les horodatages restent en mémoire sur l\'appareil et ne sont pas transmis.</string>
+    <string name="terms_usage_title">Usage et responsabilité</string>
+    <string name="terms_usage">Vous êtes responsable de l\'usage de l\'application et de l\'interprétation de ses résultats. N\'utilisez pas Pleur Bébé comme unique source de décision pour la santé de votre enfant. Le projet est fourni en l\'état, sans garantie de disponibilité, d\'exactitude ou d\'adéquation à un usage particulier.</string>
+    <string name="terms_support_title">Soutenir le projet</string>
+    <string name="terms_support">Le bouton « Soutenir » ouvre un site externe dans votre navigateur. L\'application elle-même ne transmet aucune donnée audio. La consultation du site est facultative et soumise à votre connexion.</string>
+    <string name="terms_accept">J\'ai lu et j\'accepte les conditions d\'utilisation</string>
+    <string name="terms_start">Commencer</string>
+    <string name="terms_view">Conditions d\'utilisation</string>
+    <string name="terms_version">Version 1 — décembre 2026</string>
+    <string name="support_title">Soutenir le projet</string>
+    <string name="support_text">Pleur Bébé est gratuit et sans publicité. Vous pouvez soutenir ce projet et découvrir d\'autres outils ouverts dans la page dédiée.</string>
+    <string name="support_button">Soutenir et découvrir d\'autres projets</string>
+    <string name="support_external_note">Ouvre une page externe dans votre navigateur. Aucun audio n\'est transmis.</string>
+    <string name="support_unavailable">Impossible d\'ouvrir la page de soutien. Vérifiez votre navigateur ou votre connexion.</string>
+</resources>

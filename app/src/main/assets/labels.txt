@@ -1,0 +1,6 @@
+hungry
+tired
+belly_pain
+burping
+discomfort
+no_cry
